@@ -1,0 +1,44 @@
+h1 {
+    text-align: center;
+    width: 80%;
+    border: groove 50px rgb(54, 54, 215);
+    
+
+}
+
+p{
+    text-align: center;
+    background-color: aqua;
+    font-size: 40px;
+
+}
+
+a{
+
+    font-size: 30px;
+}
+
+
+body{
+   background-image:url('daimg.gif');
+}
+
+#twolalala{
+
+    display:flex;
+    flex-direction: row;
+    align-content: center;
+}
+#twolalala img{
+    height: fit-content;
+}
+
+#sony{
+
+    display:flex;
+    flex-direction: row;
+    align-content: right;
+}
+#sony img{
+    height: fit-content;
+}
